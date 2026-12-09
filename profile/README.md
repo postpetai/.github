@@ -16,4 +16,4 @@ PostPet turns any Instagram post into a fresh, on-brand post for your page. Past
 
 - **Brand kit**: your template, fonts and colors, learned once
 - **Remake any post**: new image, new caption, same winning idea
-- **Built for feed pages**: news, sports, memes, culture and more
+- **Built for feed pages**: lifestyle, motivation, music, sports, tech and more
